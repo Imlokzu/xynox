@@ -10,7 +10,7 @@
 
 *Manage mods, texture packs, servers, and DLL injection in one beautiful interface*
 
-[Download](https://github.com/Imlokzu/xynox/releases) • [Documentation](bedrock-launcher/BUILD-INSTRUCTIONS.md) • [Discord](https://discord.gg/eQv8jvEJ)
+[Download](https://github.com/Imlokzu/xynox/releases) • [Website](https://imlokzu.github.io/xynox/) • [Discord](https://discord.gg/eQv8jvEJ)
 
 </div>
 
@@ -21,7 +21,8 @@
 ### 🎯 DLL Injection
 - Safe and reliable DLL injection for Minecraft Bedrock
 - Inject custom mods with proven method
-- Includes Xynox Client with 50+ modules
+- Support for popular clients (Horion, Solstice, Onix)
+- **Xynox Client coming soon** - Custom client in development
 
 ### 🎨 Texture Pack Manager
 - Browse and install texture packs with one click
@@ -133,11 +134,11 @@ npm run build
 
 ---
 
-## 🎮 Xynox Client
+## 🎮 Xynox Client (Coming Soon)
 
-The premium DLL mod included with the launcher.
+A custom DLL client is currently in development.
 
-### Features
+### Planned Features
 - **50+ Modules** across 5 categories
 - **Combat**: KillAura, Velocity, Reach, Criticals
 - **Movement**: Fly, Speed, NoFall, Spider
@@ -152,14 +153,16 @@ The premium DLL mod included with the launcher.
 - Lua scripting support
 - CMake build system
 
+**Status**: In active development. Use existing clients (Horion, Solstice, Onix) in the meantime.
+
 ---
 
 ## 📖 Documentation
 
-- [Build Instructions](bedrock-launcher/BUILD-INSTRUCTIONS.md)
-- [Injector Setup](launcher/injector/LatiteInjector-master/XYNOX-SETUP.md)
-- [Pack Porter Guide](Swim%20Pack%20Porter/README.md)
-- [Client Documentation](bedrock-launcher/landing/client.html)
+Visit our website for full documentation:
+- **[Official Website](https://imlokzu.github.io/xynox/)** - Complete guides and tutorials
+- **[Getting Started](https://imlokzu.github.io/xynox/docs.html)** - Quick start guide
+- **[Client Info](https://imlokzu.github.io/xynox/client.html)** - About Xynox Client (coming soon)
 
 ---
 
